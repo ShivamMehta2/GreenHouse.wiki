@@ -15,3 +15,4 @@ They are about 5 sensors used in this project. All work with each other.
 
 ## Power
 
+They are 4 main things that need to be powered, the Arduino and sensors, the lighting, water pump and Raspberry pi. The pump connects straight to the wall, so all that needed is taking on of the power leads and connecting it to the relay. The lighting for my situation 
