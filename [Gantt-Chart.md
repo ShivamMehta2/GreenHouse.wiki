@@ -1,1 +1,0 @@
-[Gantt Chart](https://docs.google.com/spreadsheets/d/13dkWGRkUpMcidtLWmUrLh-yeBIhTDSzAAmfNlQV5GEA/edit?usp=sharing)
