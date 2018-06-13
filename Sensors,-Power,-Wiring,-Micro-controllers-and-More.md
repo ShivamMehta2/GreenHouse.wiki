@@ -19,7 +19,7 @@ They are 4 main things that need to be powered, the Arduino and sensors, the lig
 
 ## Wiring 
 
-All the sensors are connected with jumper cables and are routed behind the plastic board. This is great for organization and for maintenance, if anything were to fail in the future.
+All the sensors are connected with jumper cables and are routed behind the plastic board. This is great for organization, maintenance, and if anything were to fail in the future.
 
 ## Micro controllers 
 The code is available on [here](https://github.com/ShivamMehta2/GreenHouse/tree/master/Main). This is more of the dummy, and is only used to collect data, water the plants, and time the lighting. All the necessary data goes to the Pi 3 for graphing and Data collection. Both are also mounted on the plastic board.
