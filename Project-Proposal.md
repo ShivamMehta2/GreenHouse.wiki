@@ -1,7 +1,11 @@
+# Aims of Project
+
+The aim is to create a compartment, that will contain a plant and a automated watering, grow, and monitoring system. It will use an Arduino, to input the temperature sensor, soil moisture sensor, time. It will output to the relay, which controls the lighting and water solenoid valve.
+
 # Challenges presented by the project
 
 * If the power goes out, the timing of the lighting system doesn’t go off and data is safe
-* The pressure of water isn't too low (pump is string enough)
+* The pressure of water isn't too low (valve won't effect flow of water)
 * The code must be robust, as it will be running 24/7
 * Any UI will not affect performance of water and lighting system(UI will be independent of the function)
 * Arduino 8-bit processor restrictions
