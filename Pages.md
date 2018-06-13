@@ -1,1 +1,0 @@
-[Link to Sensor and Wiring Wiki](https://github.com/ShivamMehta2/GreenHouse/wiki/Sensors,-Power,-Wiring,-Micro-controllers-and-More)
