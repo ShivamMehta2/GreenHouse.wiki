@@ -15,4 +15,11 @@ They are about 5 sensors used in this project. All work with each other.
 
 ## Power
 
-They are 4 main things that need to be powered, the Arduino and sensors, the lighting, water pump and Raspberry pi. The pump connects straight to the wall, so all that needed is taking on of the power leads and connecting it to the relay. The lighting for my situation 
+They are 4 main things that need to be powered, the Arduino and sensors, the lighting, water pump and Raspberry pi. The pump connects straight to the wall, so all that needed is taking on of the power leads and connecting it to the relay. The lighting for my situation, requires a power adapter that was included in the lighting kit. The lighting also needs to connect to the relay so that was done as well. Furthermore, the Raspberry Pi 3 has its own power adapter that will supply it power. Lastly, the Sensors are all connected to the 5v on the Ardiuno board. The Arduino itself, is powered by a DC power supply which goes through a DC buck converter.
+
+## Wiring 
+
+All the sensors are connected with jumper cables and are routed behind the plastic board. This is great for organization and for maintenance, if anything were to fail in the future.
+
+## Micro controllers 
+The code is available on [here](https://github.com/ShivamMehta2/GreenHouse/tree/master/Main). This is more of the dummy, and is only used to collect data, water the plants, and time the lighting. All the necessary data goes to the Pi 3 for graphing and Data collection. Both are also mounted on the plastic board.
