@@ -10,3 +10,7 @@ The purpose of the build is to minimize the amount of maintenance needed, along 
 # Links
 
 [Link to Sensor and Wiring Wiki](https://github.com/ShivamMehta2/GreenHouse/wiki/Sensors,-Power,-Wiring,-Micro-controllers-and-More)
+
+[Construction](https://github.com/ShivamMehta2/GreenHouse/wiki/5.-Construction-of-the-Frame)
+
+[Photo Gallery](https://github.com/ShivamMehta2/GreenHouse/wiki/6.-Photo-Gallery)
