@@ -1,3 +1,5 @@
+![](http://www.clker.com/cliparts/v/U/R/j/x/2/growing-plant-md.png)
+
 # Reflection
 My goal and end-nature of this project was to have autonomous, data-collecting and low maintenance Greenhouse. By the end of the three weeks, I have fulfilled this goal. The project has ran for 24hrs(testing), without any maintenance needed. All that needed to be done was filling up the reservoir with water. I have a UI, that works for short term graphing and current status. With the fundamentals of my project completed, there is more I want to add and improve.
 
